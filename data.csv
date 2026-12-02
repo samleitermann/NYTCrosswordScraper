@@ -3986,3 +3986,5 @@ date,puzzle_id,weekday,solve_time_secs,opened_unix,solved_unix,cheated
 2026-11-28,24687,Sat,,,,false
 2026-11-29,24574,Sun,,,,false
 2026-11-30,24697,Mon,,,,false
+2026-12-01,24698,Tue,,,,false
+2026-12-02,24696,Wed,,,,false
