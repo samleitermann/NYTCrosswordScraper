@@ -14,11 +14,12 @@ This repository contains:
 
 ![NYT Crossword Times](assets/crossword-times.png)
 
-- **Last scraped (UTC):** 2026-12-06 18:56 UTC
+- **Last scraped (UTC):** 2026-12-08 00:04 UTC
 - **Today’s completion time:** No entry for today
 
 _Updated daily by GitHub Actions._
 <!-- crossword-graph:end -->
+
 
 
 
